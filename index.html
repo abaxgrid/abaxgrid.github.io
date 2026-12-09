@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>AbaxGrid · Simula. Investiga. Cumple.</title>
-<meta name="description" content="Simuladores de negocio, investigación legal, gestión tributaria e inteligencia energética para América Latina: CRUDO, GazettePro, TaxableApp y The Energy Gazette.">
+<meta name="description" content="Simuladores de negocio, investigación legal, gestión tributaria, inteligencia energética y transformación fiscal para América Latina: CRUDO, GazettePro, TaxableApp, The Energy Gazette y TaxKaizen.">
 <meta property="og:title" content="AbaxGrid · Simula. Investiga. Cumple.">
 <meta property="og:description" content="Simuladores de negocio, investigación legal y gestión tributaria para América Latina.">
 <meta property="og:url" content="https://abaxgrid.com/">
@@ -20,7 +20,7 @@
 <style>
 :root{
   --bg:#0d1014; --panel:#151a21; --line:#232b35; --text:#e9edf2; --muted:#8b96a5;
-  --crudo:#e0a33a; --taxable:#3fbf8f; --gazette:#e5736a; --energy:#4fc1d6; --accent:#7aa7ff;
+  --crudo:#e0a33a; --taxable:#3fbf8f; --gazette:#e5736a; --energy:#4fc1d6; --kaizen:#6f9dff; --accent:#7aa7ff;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:100%}
@@ -77,6 +77,13 @@ h1{font-size:clamp(34px,7vw,64px);line-height:1.05;margin:14px 0 18px;max-width:
 .thumb.energy i{display:block;width:64px;height:5px;background:#c8102e}
 .thumb.energy span{font:700 clamp(24px,4.2vw,38px) "Space Grotesk",sans-serif;color:#fff;letter-spacing:.04em;text-align:center;line-height:1.05}
 .thumb.energy small{font:500 12px "IBM Plex Mono",monospace;color:var(--energy);letter-spacing:.2em;text-transform:uppercase}
+.thumb.kaizen{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:radial-gradient(circle at 50% 30%,#1d3566,#0d1322 72%)}
+.thumb.kaizen .rt{display:flex;align-items:center;width:62%;max-width:300px}
+.thumb.kaizen .rt b{width:14px;height:14px;border-radius:50%;background:var(--kaizen);flex:none}
+.thumb.kaizen .rt b.o{background:#0d1322;border:3px solid #ffb15c}
+.thumb.kaizen .rt i{height:4px;flex:1;background:var(--kaizen)}
+.thumb.kaizen span{font:700 clamp(30px,5vw,48px) "Space Grotesk",sans-serif;color:#fff;letter-spacing:-.02em}
+.thumb.kaizen small{font:500 12px "IBM Plex Mono",monospace;color:var(--kaizen);letter-spacing:.18em;text-transform:uppercase;text-align:center}
 .soon-cta::after{content:none}
 .body{padding:20px 20px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
 .tag{font:500 11px "IBM Plex Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--c)}
@@ -185,6 +192,18 @@ html[lang="en"] [data-en],html[lang="pt"] [data-pt]{display:revert}
         <span class="cta"><span data-es>Leer la Gazette</span><span data-en>Read the Gazette</span><span data-pt>Ler a Gazette</span></span>
       </div>
     </a>
+    <a class="card" href="/taxkaizen/" style="--c:var(--kaizen)">
+      <div class="thumb kaizen" aria-hidden="true"><span>TaxKaizen</span><div class="rt"><b></b><i></i><b></b><i></i><b></b><i></i><b class="o"></b></div><small>Finance &amp; Tax Transformation</small></div>
+      <div class="body">
+        <span class="tag"><span data-es>Servicio · Transformación fiscal y financiera</span><span data-en>Service · Finance &amp; tax transformation</span><span data-pt>Serviço · Transformação fiscal e financeira</span></span>
+        <h2>TaxKaizen</h2>
+        <p>
+          <span data-es>Un experto trabaja junto a tu responsable de finanzas, de impuestos o de transformación durante 12 meses: diagnóstico STARS, mapeo lean y resultados tempranos en 90 días. Diagnóstico gratuito de 30 minutos.</span>
+          <span data-en>An expert works alongside your head of finance, head of tax or transformation manager for 12 months: a STARS diagnosis, lean mapping and early wins in 90 days. Free 30-minute diagnostic.</span><span data-pt>Um especialista trabalha ao lado do seu responsável de finanças, de impostos ou de transformação durante 12 meses: diagnóstico STARS, mapeamento lean e resultados rápidos em 90 dias. Diagnóstico gratuito de 30 minutos.</span>
+        </p>
+        <span class="cta"><span data-es>Conocer el servicio</span><span data-en>Explore the service</span><span data-pt>Conhecer o serviço</span></span>
+      </div>
+    </a>
   </main>
 
   <section class="band" id="soluciones" aria-labelledby="sol-h">
@@ -213,9 +232,9 @@ html[lang="en"] [data-en],html[lang="pt"] [data-pt]{display:revert}
     </div>
     <div>
       <p>
-        <span data-es><b>AbaxGrid es una marca de Proactivados, S.A.</b>, la empresa que diseña, desarrolla y opera CRUDO, GazettePro, TaxableApp y The Energy Gazette.</span>
-        <span data-en><b>AbaxGrid is a brand of Proactivados, S.A.</b>, the company that designs, builds and runs CRUDO, GazettePro, TaxableApp and The Energy Gazette.</span>
-        <span data-pt><b>AbaxGrid é uma marca da Proactivados, S.A.</b>, a empresa que projeta, desenvolve e opera CRUDO, GazettePro, TaxableApp e The Energy Gazette.</span>
+        <span data-es><b>AbaxGrid es una marca de Proactivados, S.A.</b>, la empresa que diseña, desarrolla y opera CRUDO, GazettePro, TaxableApp y The Energy Gazette, y que ofrece TaxKaizen, el servicio de acompañamiento en transformación fiscal y financiera.</span>
+        <span data-en><b>AbaxGrid is a brand of Proactivados, S.A.</b>, the company that designs, builds and runs CRUDO, GazettePro, TaxableApp and The Energy Gazette, and offers TaxKaizen, its finance and tax transformation companion service.</span>
+        <span data-pt><b>AbaxGrid é uma marca da Proactivados, S.A.</b>, a empresa que projeta, desenvolve e opera CRUDO, GazettePro, TaxableApp e The Energy Gazette, e que oferece TaxKaizen, o serviço de acompanhamento em transformação fiscal e financeira.</span>
       </p>
       <p>
         <span data-es>Fundada por Danny Peña, abogado y contador especializado en tributación de la inversión transfronteriza. Unimos derecho, finanzas y tecnología para que las decisiones de negocio se tomen con la ley y los números a la vista.</span>
